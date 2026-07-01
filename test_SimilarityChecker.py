@@ -17,3 +17,7 @@ def test_alpha_partion(checker):
 def test_alpha_0(checker):
     checker.answer = 'ABC'
     assert checker.check_alpha('D') == 0
+
+def test_alpha_20(checker):
+    checker.answer = 'AA'
+    assert checker.check_alpha('AE') == (1/2)*40
